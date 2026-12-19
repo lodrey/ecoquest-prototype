@@ -1,1 +1,0 @@
-var e={_note:`公開前の確認で、人が確かめて書く。空・falseのままだと npm run release-check が「まだ」と報告する。`,contact:``,trademarkChecked:!1,aiTermsChecked:!1,helplinesChecked:!0,aiMonthlyCapSet:!1},t=e=>e?`建物や場所などの権利についてのご連絡は、${e} へお願いします。連絡があった場所は、すぐに別の絵へ差しかえます。`:``,n=`実在の建物は、各施設の公認作品ではありません。国連の承認を受けた内容ではありません。`;export{n,t as r,e as t};

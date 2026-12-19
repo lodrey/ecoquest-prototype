@@ -1,1 +1,0 @@
-export{n as gardenScene}from"./c-garden2.js";
