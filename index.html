@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>ECOQUEST</title>
+    <meta
+      name="claude:search"
+      content="AIロボットのソラと世界を旅してSDGsを学ぶ、子ども向け3Dゲーム「ECOQUEST」の試作です。タイトルからプロフィール作り、東京駅の町歩き、新幹線・バス・飛行機の搭乗、好奇心の庭までを、ボタンと地面のタップで進みます。明るい色の3Dで、町は一人称視点です。デジタルパスポートも開けます。"
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <style>.boot{z-index:25;text-align:center;color:#fff;background:linear-gradient(#3f9bea,#bfe6fb);place-content:center;margin:0;font:900 clamp(16px,4vh,28px)/1.8 Hiragino Maru Gothic ProN,Zen Maru Gothic,sans-serif;display:grid;position:fixed;inset:0}.boot small{font-size:.7em}.boot[hidden]{display:none}</style>
+    <script>(function(){var M={};var F=window.fetch;window.fetch=function(i,o){try{var u=typeof i==="string"?i:(i&&i.url)||String(i);var p=new URL(u,location.href).pathname;if(/\.glb$/.test(p)){for(var k in M){if(p===("/"+k)||p.endsWith("/"+k)){return F.call(this,M[k],o)}}}}catch(e){}return F.apply(this,arguments)}})();</script>
+<script type="module" crossorigin src="./a/index.js"></script>
+    <link rel="modulepreload" crossorigin href="./a/c-modulepreload-polyfill.js">
+    <link rel="modulepreload" crossorigin href="./a/c-preload-helper.js">
+    <link rel="modulepreload" crossorigin href="./a/c-ui.js">
+    <link rel="modulepreload" crossorigin href="./a/c-legal.js">
+    <link rel="modulepreload" crossorigin href="./a/c-sound.js">
+    <link rel="modulepreload" crossorigin href="./a/c-ui2.js">
+    <link rel="modulepreload" crossorigin href="./a/c-finalrules.js">
+    <link rel="stylesheet" crossorigin href="./a/index.css">
+  </head>
+  <body>
+    <p class="boot" id="boot">ECOQUEST<br />じゅんび中…</p>
+    <script>
+      // 3Dを出せない端末や、読みこみに失敗したときに、止まった画面のままにしない
+      (() => {
+        const b = document.getElementById("boot"),
+          say = (e) => {
+            if (document.body.dataset.ready && !document.querySelector(".wait.on")) return; // 遊べているあいだは出さない
+            b.hidden = false;
+            b.innerHTML = /webgl/i.test(String(e.message || e.reason || ""))
+              ? "この端末では 3Dを 出せませんでした。<br><small>新しめの パソコン・iPad・スマホで ためしてください。</small>"
+              : "読みこみに しっぱいしました。<br><small>ページを ひらきなおしてください。</small>";
+          };
+        addEventListener("error", say);
+        addEventListener("unhandledrejection", say);
+      })();
+    </script>
+  </body>
+</html>
